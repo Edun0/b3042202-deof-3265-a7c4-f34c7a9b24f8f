@@ -1,0 +1,42 @@
+* { box-sizing: border-box; }
+:root { font-family: "Lato", "Segoe UI", Arial, sans-serif; color: #898989; background: #eaeaea; }
+body { margin: 0; font-size: 16px; }
+.page { min-height: 100vh; display: grid; grid-template-columns: 33.5% 1fr; }
+.photo { background: url("imagem/retrato.png") center center / cover no-repeat; min-height: 100vh; }
+.panel { display: flex; flex-direction: column; min-width: 0; }
+main { padding: 48px 3.8% 48px; flex: 1; }
+.brand { display: flex; justify-content: space-between; align-items: flex-start; min-height: 178px; gap: 24px; }
+.institution { line-height: 1.5; }
+.institution strong { font-weight: 600; }
+.institution small { display: block; font-size: 11px; margin-top: 5px; }
+.logo { width: min(31%, 355px); height: auto; margin-top: 17px; }
+h1 { font-size: 46px; font-weight: 300; margin: 0 0 16px; line-height: 1.2; }
+h2 { font-size: 32px; font-weight: 400; margin: 0 0 20px; line-height: 1.2; }
+h2 strong { color: #36adca; font-weight: 600; }
+.details { line-height: 1.5; margin-bottom: 16px; }
+.details b { font-weight: 600; }
+.notice { padding: 16px; background: #dedfe0; border: 1px solid #cfd2d4; border-radius: 4px; color: #48515a; }
+p { margin: 0 0 8px; line-height: 1.5; }
+button { border: 0; border-radius: 4px; background: #f5f6f7; color: #111; padding: 10px 13px; font: inherit; cursor: pointer; }
+button:hover { background: #fff; }
+button:focus-visible { outline: 2px solid #258eaa; outline-offset: 3px; }
+footer { background: #d1d1d1; color: #666; text-align: right; padding: 9px 20px; font-size: 12px; }
+dialog { border: 1px solid #ccc; border-radius: 6px; padding: 28px; max-width: min(90vw, 560px); color: #555; }
+dialog::backdrop { background: #0007; }
+@media (max-width: 760px) {
+  .page { grid-template-columns: 1fr; }
+  .photo { min-height: 0; height: 240px; background-position: center 22%; }
+  main { padding: 24px 20px 36px; }
+  .brand { min-height: 115px; align-items: flex-start; }
+  .logo { width: 32%; margin-top: 0; }
+  h1 { font-size: 32px; }
+  h2 { font-size: 22px; }
+}
+@media print {
+  .page { display: none; }
+  dialog[open] { position: static; border: 0; max-width: none; }
+  dialog form { display: none; }
+}
+.download { display: inline-block; border-radius: 4px; background: #f5f6f7; color: #111; padding: 10px 13px; text-decoration: none; }
+.download:hover { background: #fff; }
+.download:focus-visible { outline: 2px solid #258eaa; outline-offset: 3px; }
